@@ -12,9 +12,12 @@
 <p id="warn2" style="color: limegreen;">버튼을 한번 누르면 색이 바뀌고 다시 누르면 원래대로 돌아옴</p>
 <button onclick="const p = document.getElementById('warn2'); p.style.color = (p.style.color === 'gold') ? 'limegreen' : 'gold';">색 바꾸기</button>
 
-
+<h2 id="greeting">이름을 입력해 주세요!</h2>
+<input id="nameInput" type="text" placeholder="이름 입력">
+<button onclick="const name = document.getElementById('nameInput').value.trim(); document.getElementById('greeting').innerText = name ? '안녕, ' + name + '!' : '이름을 입력해 주세요!';">인사하기</button>
 
   
+
   </body>
 </html>
   
